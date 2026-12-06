@@ -3,6 +3,7 @@ pub mod day02;
 pub mod day03;
 pub mod day04;
 pub mod day05;
+pub mod day06;
 
 use crate::solution::Solution;
 
@@ -13,6 +14,7 @@ pub fn get_day(day: u8) -> Option<Box<dyn Solution>> {
         3 => Some(Box::new(day03::Day03)),
         4 => Some(Box::new(day04::Day04)),
         5 => Some(Box::new(day05::Day05)),
+        6 => Some(Box::new(day06::Day06)),
         _ => None,
     }
 }
